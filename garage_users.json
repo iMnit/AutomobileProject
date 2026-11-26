@@ -1,0 +1,18 @@
+{
+  "admin": {
+    "password": "admin123",
+    "role": "Admin"
+  },
+  "tech": {
+    "password": "tech123",
+    "role": "Technician"
+  },
+  "finance": {
+    "password": "fin123",
+    "role": "Finance"
+  },
+  "tanmay": {
+    "password": "12345",
+    "role": "Finance"
+  }
+}

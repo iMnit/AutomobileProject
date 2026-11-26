@@ -1,0 +1,11 @@
+job_id,customer,vehicle,reg_no,service,cost,discount,status,payment_status,payment_mode,notes,date
+JOB-1001,Naitik Kushwaha,John Dear,UP28ER4567,Bi-LED Fog Lamp Upgrade,8500,0,Completed,Paid,-,,2026-11-21
+JOB-1002,amarsh,crysta,PB69D0098,Full Ceramic Coating (9H)::18000 | 3M Compounding & Polish::4500 | Bi-LED Fog Lamp Upgrade::8500 | Interior Deep Detailing::3500 | General Periodic Service::6000 | PPF Partial Protection::25000,65500,10.0,Completed,Paid,Cash,WELL GOOD MAINTAIN,2026-11-21
+JOB-1003,shiv,fortuner,PB29X0001,Interior Deep Detailing::3500 | General Periodic Service::6000,9500,7.5,Completed,Paid,UPI,carefully,2026-11-21
+JOB-1004,tanvi,maruti 800,PB 10 FE9109,Full Ceramic Coating (9H)::18000 | 3M Compounding & Polish::4500 | Bi-LED Fog Lamp Upgrade::8500 | Interior Deep Detailing::3500 | General Periodic Service::6000 | PPF Partial Protection::25000,65500,10.0,Completed,Paid,UPI,,2026-11-21
+JOB-1005,ajay,tata nano,HR26EV0001,Full Ceramic Coating (9H)::18000 | 3M Compounding & Polish::4500 | Bi-LED Fog Lamp Upgrade::8500 | Interior Deep Detailing::3500,34500,100.0,Completed,Paid,UPI,,2026-11-21
+JOB-1006,tarak,ferrari,PB 23X0000,Full Ceramic Coating (9H)::18000 | 3M Compounding & Polish::4500 | Bi-LED Fog Lamp Upgrade::8500 | Interior Deep Detailing::3500 | General Periodic Service::6000 | PPF Partial Protection::25000 | car wash::1500 | engine service::10000,77000,0.0,Completed,Paid,Card,,2026-11-22
+JOB-1007,shams,fortuner,PB S 2345,PPF Partial Protection::25000 | car wash::1500 | engine service::10000,36500,20.0,Completed,Paid,Cash,,2026-11-22
+JOB-1008,priyanshu,i20,PB3E343,Full Ceramic Coating (9H)::18000 | Interior Deep Detailing::3500 | car wash::1500,23000,30.0,Completed,Paid,UPI,,2026-11-23
+JOB-1009,SHUBHAM,ROYCE ROYACE,UP01CK7766,Full Ceramic Coating (9H)::18000 | 3M Compounding & Polish::4500 | Bi-LED Fog Lamp Upgrade::8500 | Interior Deep Detailing::3500 | General Periodic Service::6000 | PPF Partial Protection::25000 | car wash::1500 | engine service::10000,77000,25.0,Completed,Paid,Cash,FRONT ACCIEDENTAL,2026-11-25
+JOB-1010,Prince,Toyota Vellfire,UP93CK3333,Interior Deep Detailing::3500 | General Periodic Service::6000,9500,10.0,Completed,Paid,UPI,,2026-11-26
